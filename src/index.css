@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-deep: #1F2F98;
+  --color-brand-light: #FFFFFF;
+}
+
+@layer utilities {
+  .light-flare {
+    position: fixed;
+    width: 40vw;
+    height: 40vw;
+    background: radial-gradient(circle, rgba(31, 47, 152, 0.15) 0%, transparent 70%);
+    filter: blur(60px);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .soft-dance:hover {
+    animation: dance 0.6s ease-in-out infinite alternate;
+  }
+
+  @keyframes dance {
+    0% { transform: translateY(0) scale(1); }
+    100% { transform: translateY(-4px) scale(1.02); }
+  }
+
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-xl border border-white/20 shadow-xl rounded-3xl;
+  }
+
+  .marquee-container {
+    overflow: hidden;
+    width: 100%;
+    mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+    contain: paint;
+  }
+
+  .marquee-content-left {
+    display: flex;
+    width: max-content;
+    animation: marquee-left 80s linear infinite;
+    will-change: transform;
+    backface-visibility: hidden;
+    perspective: 1000px;
+  }
+
+  .marquee-content-right {
+    display: flex;
+    width: max-content;
+    animation: marquee-right 80s linear infinite;
+    will-change: transform;
+    backface-visibility: hidden;
+    perspective: 1000px;
+  }
+
+  .marquee-container:hover .marquee-content-left,
+  .marquee-container:hover .marquee-content-right {
+    animation-play-state: paused;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-brand-deep/30 rounded-full;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    @apply bg-brand-deep/50;
+  }
+
+  @keyframes marquee-left {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-50%, 0, 0); }
+  }
+
+  @keyframes marquee-right {
+    0% { transform: translate3d(-50%, 0, 0); }
+    100% { transform: translate3d(0, 0, 0); }
+  }
+}
+
+/* Markdown Styles */
+.markdown-body {
+  @apply prose prose-neutral max-w-none prose-headings:text-brand-deep prose-p:text-brand-deep/80 prose-strong:text-brand-deep prose-ul:list-disc prose-ol:list-decimal;
+}
