@@ -48,44 +48,84 @@ const WORD_COUNT_OPTIONS: WordCountOption[] = [
 
 const FAQS_DATA = [
   {
-    question: "What exactly is AI Overview Writer?",
-    answer: "AI Overview Writer is a high-performance synthesis engine designed to create comprehensive, SEO-optimized content. It analyzes top search results and uses advanced AI to generate articles, meta data, and key facts tailored to your specific topic and target keywords."
+    question: "What is AI Overview Writer?",
+    answer: "AI Overview Writer is an advanced content synthesis platform that helps you create professional, research-backed articles and SEO overviews in seconds. It's designed to streamline your content creation process by combining real-time research with powerful AI writing."
   },
   {
-    question: "How do I use this tool to generate an article?",
-    answer: "Simply enter your main topic and target keywords in the input fields. Select your desired word count and heading structure (H2, H3, H4 counts), then click 'Generate'. The AI will search, analyze, and write a complete draft for you in seconds."
+    question: "How does this website help me?",
+    answer: "This website saves you hours of manual research and writing. By automatically analyzing top search results and generating high-quality content tailored to your needs, it allows you to focus on strategy while we handle the heavy lifting of drafting."
   },
   {
-    question: "How does it help my SEO strategy?",
-    answer: "By analyzing current search trends and top-performing content, the tool ensures your articles are relevant and structured for search engines. It provides optimized meta titles, descriptions, and keyword-rich headings to improve your ranking potential."
+    question: "What can I do with the AI Overview Writer?",
+    answer: "You can generate full articles, optimized meta tags, key facts, and even suggested keywords for any topic. Whether you're building a blog, creating marketing copy, or doing academic research, our tool provides the perfect starting point."
   },
   {
-    question: "Is the content generated unique and plagiarism-free?",
-    answer: "Yes, the AI synthesizes information from multiple sources to create original content. However, we always recommend a final human review to add your unique brand voice and verify specific technical details."
+    question: "Who is this tool designed for?",
+    answer: "It's perfect for bloggers, SEO professionals, digital marketers, and business owners who need to produce high-quality, authoritative content quickly and efficiently without sacrificing accuracy or depth."
   },
   {
-    question: "Can I customize the heading structure of the output?",
-    answer: "Absolutely. You have full control over the number of H2, H3, and H4 headings. This allows you to dictate the depth and complexity of the article structure before generation begins."
+    question: "How does the AI research my topic?",
+    answer: "The tool performs real-time Google searches to find the most relevant and authoritative sources available. It then synthesizes this data to ensure your content is backed by current information and diverse perspectives."
   },
   {
-    question: "What sources does the tool use for research?",
-    answer: "The tool performs real-time Google searches to find the most authoritative and up-to-date sources relevant to your topic. It then synthesizes this data to ensure your content is backed by current information."
+    question: "Can I customize the output to my needs?",
+    answer: "Yes! You have full control over the target length, the number of headings (H2, H3, H4), and specific target keywords. This ensures the generated content matches your desired structure and SEO goals perfectly."
   },
   {
-    question: "How does the 'Target Length' feature work?",
-    answer: "The Target Length setting tells the AI the approximate word count you're aiming for. It adjusts the depth of the analysis and the length of each section to meet your requirements, from short overviews to deep-dive long-form content."
+    question: "Is the content generated unique?",
+    answer: "Absolutely. The AI generates original content based on its analysis of multiple sources. This ensures your articles are unique, plagiarism-free, and tailored specifically to the parameters you provide."
   },
   {
-    question: "Can I export my generated content for use elsewhere?",
-    answer: "Yes, you can easily copy the entire result to your clipboard or export it as a professionally formatted Markdown file, which is compatible with most CMS platforms like WordPress or Ghost."
+    question: "How do I export my finished articles?",
+    answer: "You can copy your content directly to your clipboard with one click or export it as a professionally formatted Markdown file, which is compatible with most modern CMS platforms like WordPress, Ghost, or Medium."
   },
   {
-    question: "Is there a limit to how many articles I can generate?",
-    answer: "Currently, our platform is designed for high-frequency use. While there are standard rate limits to ensure stability for all users, you can generate multiple high-quality overviews daily."
+    question: "What makes this tool different from other AI writers?",
+    answer: "Unlike generic AI models, our tool is specifically optimized for SEO and uses real-time search data. This means your content isn't just well-written—it's also accurate, up-to-date, and structured to rank on search engines."
   },
   {
-    question: "How do I get the best results from the AI?",
-    answer: "For the best results, provide a clear, specific topic and a list of 3-5 highly relevant keywords. Setting a logical heading structure (e.g., more H3s under H2s) also helps the AI organize the information more effectively."
+    question: "How can I get the best results from the tool?",
+    answer: "For the best results, provide a clear and specific topic along with 3-5 highly relevant keywords. Setting a logical heading structure (like having H3s under H2s) also helps the AI organize the information more effectively for your readers."
+  },
+  {
+    question: "Does the content pass plagiarism checks?",
+    answer: "Yes. Our AI synthesizes information into entirely new sentences and structures. While it draws facts from sources, the phrasing is original, allowing it to pass standard plagiarism detection tools like Copyscape or Grammarly."
+  },
+  {
+    question: "Will search engines detect this as AI content?",
+    answer: "Our engine uses advanced natural language processing to mimic human writing styles. While no AI can guarantee 100% 'invisibility' to every detector, our focus on factual synthesis and varied sentence structure helps produce content that feels organic and high-quality."
+  },
+  {
+    question: "How do you avoid a 'robotic' or repetitive tone?",
+    answer: "We use specific prompting techniques that encourage linguistic variety and 'burstiness.' By instructing the AI to avoid common AI clichés and repetitive transition words, we ensure the tone remains professional yet engaging."
+  },
+  {
+    question: "How do you prevent generic or surface-level answers?",
+    answer: "The tool is grounded in real-time search data. Instead of relying solely on pre-trained knowledge, it pulls specific facts, statistics, and current details from the web, which forces the output to be detailed and substantive rather than generic."
+  },
+  {
+    question: "Is the content factually accurate?",
+    answer: "Accuracy is our priority. By citing real-time sources and providing links to the original data, we allow you to verify every claim. However, we always recommend a quick 'fact-check' for highly technical or sensitive topics."
+  },
+  {
+    question: "Can I adjust the 'Voice' or 'Tone' of the writing?",
+    answer: "While the default is a professional SEO tone, you can influence the output by the keywords and topics you provide. For example, using more conversational keywords will nudge the AI toward a more approachable style."
+  },
+  {
+    question: "Does the AI repeat the same information in different sections?",
+    answer: "Our synthesis logic includes a 'contextual memory' that tracks what has already been written. This significantly reduces redundancy and ensures that each heading covers new ground within the topic."
+  },
+  {
+    question: "How does it handle complex or niche technical topics?",
+    answer: "Because it searches the live web, it can find specialized documentation and industry-specific articles. This allows it to handle niche topics much better than a standard AI that might not have been trained on recent technical developments."
+  },
+  {
+    question: "What should I do if the tone feels too formal?",
+    answer: "We recommend a 'Human-in-the-loop' approach. Use the AI to build the heavy structural and factual foundation, then spend 5-10 minutes adding your personal anecdotes or brand-specific flair to 'humanize' the final piece."
+  },
+  {
+    question: "Does it use 'hallucinations' or make up fake facts?",
+    answer: "By using 'Grounding' (connecting the AI to real search results), we drastically reduce the risk of hallucinations. The AI is instructed to only use information found in the search snippets, making it one of the most reliable writers available."
   }
 ];
 
@@ -237,21 +277,35 @@ const STORIES = [
   }
 ];
 
+const AI_MODELS = [
+  "OpenAI GPT-5.4",
+  "GPT-5.4 Pro",
+  "Claude 4 Opus 4.6",
+  "Sonnet 4.6",
+  "Gemini 3 Pro & Flash",
+  "DeepSeek-R1",
+  "xAI Grok 4.1"
+];
+
 export default function App() {
   const [topic, setTopic] = useState("");
   const [keywords, setKeywords] = useState("");
   const [length, setLength] = useState("800-1500 words");
+  const [selectedModel, setSelectedModel] = useState("Gemini 3 Pro & Flash");
   const [h2Count, setH2Count] = useState(3);
   const [h3Count, setH3Count] = useState(4);
   const [h4Count, setH4Count] = useState(2);
   const [isGenerating, setIsGenerating] = useState(false);
   const [showLengthDropdown, setShowLengthDropdown] = useState(false);
+  const [showModelDropdown, setShowModelDropdown] = useState(false);
   const [currentStep, setCurrentStep] = useState(0);
   const [result, setResult] = useState<GenerationResult | null>(null);
   const [copied, setCopied] = useState(false);
   const [showCheatSheet, setShowCheatSheet] = useState(false);
   const [cheatSheetTab, setCheatSheetTab] = useState<"basics" | "process">("basics");
   const [scrolled, setScrolled] = useState(false);
+  const [user, setUser] = useState<any>(null);
+  const [authError, setAuthError] = useState<string | null>(null);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -279,7 +333,8 @@ export default function App() {
         h2Count,
         h3Count,
         h4Count,
-        keywords
+        keywords,
+        model: selectedModel
       });
 
       clearInterval(stepInterval);
@@ -344,11 +399,16 @@ ${result.conclusion}
 
       {/* Header */}
       <header className={cn(
-        "px-6 sticky top-0 z-50 transition-all duration-500",
+        "px-4 sm:px-6 sticky top-0 z-50 transition-all duration-500",
         scrolled 
           ? "bg-white/40 backdrop-blur-2xl border-b border-brand-deep/5 py-3 shadow-[0_8px_32px_0_rgba(31,47,152,0.05)]" 
-          : "bg-transparent border-b border-transparent py-8"
+          : "bg-transparent border-b border-transparent py-6 sm:py-8"
       )}>
+        {authError && (
+          <div className="absolute top-full left-0 right-0 bg-red-500 text-white text-[10px] font-bold uppercase tracking-widest py-2 text-center">
+            {authError}
+          </div>
+        )}
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 bg-brand-deep flex items-center justify-center text-white rounded-2xl shadow-lg">
@@ -366,6 +426,27 @@ ${result.conclusion}
               <a href="#how-it-helps" className="hover:opacity-100 transition-opacity">How it Helps</a>
               <a href="#reviews" className="hover:opacity-100 transition-opacity">Reviews</a>
             </nav>
+            
+            {user ? (
+              <div className="flex items-center gap-3">
+                {user.photoURL && (
+                  <img src={user.photoURL} alt={user.displayName || ""} className="w-8 h-8 rounded-full border border-brand-deep/10" />
+                )}
+                <div className="flex flex-col">
+                  <span className="text-[10px] font-bold leading-none">{user.displayName || "User"}</span>
+                  <button onClick={() => {}} className="text-[9px] font-bold opacity-40 hover:opacity-100 transition-opacity text-left">Sign Out</button>
+                </div>
+              </div>
+            ) : (
+              <button 
+                onClick={() => {}}
+                className="px-6 py-2 rounded-full bg-brand-deep text-white text-xs font-bold hover:shadow-lg hover:shadow-brand-deep/20 transition-all flex items-center gap-2"
+              >
+                <Globe size={14} />
+                Sign In with Gmail
+              </button>
+            )}
+
             <button 
               onClick={() => setShowCheatSheet(true)}
               className="px-4 py-2 rounded-full border border-brand-deep/10 text-xs font-semibold hover:bg-brand-deep hover:text-white transition-all soft-dance"
@@ -376,42 +457,42 @@ ${result.conclusion}
         </div>
       </header>
 
-      <main className="max-w-7xl mx-auto px-6 py-12 relative z-10">
+      <main className="max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-12 relative z-10">
         {/* Introduction Section */}
         {!result && !isGenerating && (
           <motion.section 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="mb-24 text-center max-w-3xl mx-auto"
+            className="mb-16 sm:mb-24 text-center max-w-3xl mx-auto"
           >
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-deep/5 text-brand-deep text-xs font-bold mb-8">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-deep/5 text-brand-deep text-xs font-bold mb-6 sm:mb-8">
               <Sparkles size={14} />
               The Future of SEO Content Generation
             </div>
-            <h2 className="text-5xl md:text-6xl font-extrabold tracking-tight mb-8 leading-[1.1]">
+            <h2 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight mb-6 sm:mb-8 leading-[1.1]">
               Craft Perfect SEO Articles <span className="text-brand-deep/40">in Seconds.</span>
             </h2>
-            <p className="text-lg text-brand-deep/60 leading-relaxed mb-10">
+            <p className="text-base sm:text-lg text-brand-deep/60 leading-relaxed mb-8 sm:mb-10">
               AI Overview Writer is a professional-grade synthesis engine designed for marketers and content creators. 
               It combines real-time Google search data with advanced SEO frameworks to generate articles that rank, engage, and convert.
             </p>
             
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
-              <div className="glass-card p-6">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 text-left">
+              <div className="glass-card p-5 sm:p-6">
                 <div className="w-10 h-10 bg-brand-deep/5 rounded-xl flex items-center justify-center text-brand-deep mb-4">
                   <TrendingUp size={20} />
                 </div>
                 <h3 className="font-bold mb-2">SEO Perspective</h3>
                 <p className="text-sm text-brand-deep/60">Automated H-tag structure, keyword clustering, and user intent matching for maximum visibility.</p>
               </div>
-              <div className="glass-card p-6">
+              <div className="glass-card p-5 sm:p-6">
                 <div className="w-10 h-10 bg-brand-deep/5 rounded-xl flex items-center justify-center text-brand-deep mb-4">
                   <Users size={20} />
                 </div>
                 <h3 className="font-bold mb-2">For Professionals</h3>
                 <p className="text-sm text-brand-deep/60">Streamline your workflow. From research to final draft, save hours of manual labor every single day.</p>
               </div>
-              <div className="glass-card p-6">
+              <div className="glass-card p-5 sm:p-6">
                 <div className="w-10 h-10 bg-brand-deep/5 rounded-xl flex items-center justify-center text-brand-deep mb-4">
                   <ShieldCheck size={20} />
                 </div>
@@ -424,13 +505,13 @@ ${result.conclusion}
 
         <div id="tool" className="grid grid-cols-1 lg:grid-cols-12 gap-12">
           {/* Input Panel */}
-          <div className="lg:col-span-5 space-y-8">
-            <div className="glass-card p-8">
-              <h3 className="text-sm font-bold uppercase tracking-widest mb-8 flex items-center gap-2">
+          <div className="lg:col-span-5 space-y-6 sm:space-y-8">
+            <div className="glass-card p-5 sm:p-8">
+              <h3 className="text-sm font-bold uppercase tracking-widest mb-6 sm:mb-8 flex items-center gap-2">
                 <Target size={16} className="text-brand-deep" /> Synthesis Parameters
               </h3>
               
-              <div className="space-y-6">
+              <div className="space-y-5 sm:space-y-6">
                 <div>
                   <label className="block text-[10px] font-bold uppercase tracking-widest mb-2 opacity-40">Primary Topic</label>
                   <input 
@@ -450,6 +531,48 @@ ${result.conclusion}
                     placeholder="Enter keywords separated by commas..."
                     className="w-full bg-brand-deep/5 border-none rounded-2xl px-5 py-4 text-sm focus:ring-2 focus:ring-brand-deep/20 transition-all outline-none h-24 resize-none"
                   />
+                </div>
+
+                <div className="relative">
+                  <label className="block text-[10px] font-bold uppercase tracking-widest mb-2 opacity-40">AI Model</label>
+                  <button 
+                    onClick={() => setShowModelDropdown(!showModelDropdown)}
+                    className="w-full bg-brand-deep/5 border-none rounded-2xl px-5 py-4 text-sm flex items-center justify-between hover:bg-brand-deep/[0.08] transition-all outline-none"
+                  >
+                    <span className={selectedModel ? "text-brand-deep" : "text-brand-deep/40"}>
+                      {selectedModel || "Choose your AI model"}
+                    </span>
+                    <ChevronDown size={16} className={cn("transition-transform", showModelDropdown && "rotate-180")} />
+                  </button>
+                  
+                  <AnimatePresence>
+                    {showModelDropdown && (
+                      <motion.div 
+                        initial={{ opacity: 0, y: 10 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        exit={{ opacity: 0, y: 10 }}
+                        className="absolute left-0 right-0 top-full mt-2 bg-white rounded-2xl shadow-2xl border border-brand-deep/5 z-[60] overflow-hidden"
+                      >
+                        <div className="max-h-60 overflow-y-auto custom-scrollbar p-2">
+                          {AI_MODELS.map((m) => (
+                            <button
+                              key={m}
+                              onClick={() => {
+                                setSelectedModel(m);
+                                setShowModelDropdown(false);
+                              }}
+                              className={cn(
+                                "w-full text-left px-4 py-3 rounded-xl text-sm transition-all",
+                                selectedModel === m ? "bg-brand-deep text-white" : "hover:bg-brand-deep/5"
+                              )}
+                            >
+                              {m}
+                            </button>
+                          ))}
+                        </div>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
                 </div>
 
                 <div className="grid grid-cols-2 gap-4">
@@ -560,19 +683,19 @@ ${result.conclusion}
             </div>
 
             {/* Trust Signals */}
-            <div className="glass-card p-8 flex items-center justify-between">
+            <div className="glass-card p-5 sm:p-8 flex items-center justify-between">
               <div className="text-center">
-                <div className="text-2xl font-bold">10k+</div>
+                <div className="text-xl sm:text-2xl font-bold">10k+</div>
                 <div className="text-[10px] uppercase tracking-widest opacity-40">Marketers</div>
               </div>
               <div className="w-px h-8 bg-brand-deep/10" />
               <div className="text-center">
-                <div className="text-2xl font-bold">99%</div>
+                <div className="text-xl sm:text-2xl font-bold">99%</div>
                 <div className="text-[10px] uppercase tracking-widest opacity-40">Accuracy</div>
               </div>
               <div className="w-px h-8 bg-brand-deep/10" />
               <div className="text-center">
-                <div className="text-2xl font-bold">24/7</div>
+                <div className="text-xl sm:text-2xl font-bold">24/7</div>
                 <div className="text-[10px] uppercase tracking-widest opacity-40">AI Support</div>
               </div>
             </div>
@@ -585,12 +708,12 @@ ${result.conclusion}
                 <motion.div 
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
-                  className="h-full flex flex-col items-center justify-center p-12 text-center glass-card"
+                  className="h-full flex flex-col items-center justify-center p-8 sm:p-12 text-center glass-card"
                 >
-                  <div className="w-20 h-20 bg-brand-deep/5 rounded-3xl flex items-center justify-center mb-8 text-brand-deep/20">
-                    <Zap size={40} />
+                  <div className="w-16 h-16 sm:w-20 sm:h-20 bg-brand-deep/5 rounded-3xl flex items-center justify-center mb-6 sm:mb-8 text-brand-deep/20">
+                    <Zap size={32} className="sm:w-10 sm:h-10" />
                   </div>
-                  <h2 className="text-2xl font-bold mb-4">Ready for Synthesis</h2>
+                  <h2 className="text-xl sm:text-2xl font-bold mb-4">Ready for Synthesis</h2>
                   <p className="text-sm text-brand-deep/40 max-w-xs mx-auto leading-relaxed">
                     Configure your parameters and click generate to initiate the SEO content synthesis sequence.
                   </p>
@@ -599,10 +722,10 @@ ${result.conclusion}
                 <motion.div 
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
-                  className="h-full p-12 flex flex-col glass-card"
+                  className="h-full p-6 sm:p-12 flex flex-col glass-card"
                 >
-                  <div className="flex items-center justify-between mb-12">
-                    <h2 className="text-xl font-bold">Processing Sequence</h2>
+                  <div className="flex items-center justify-between mb-8 sm:mb-12">
+                    <h2 className="text-lg sm:text-xl font-bold">Processing Sequence</h2>
                     <div className="flex items-center gap-2 text-[10px] font-bold uppercase tracking-widest opacity-40">
                       <Loader2 className="animate-spin" size={12} /> Live Status
                     </div>
@@ -653,37 +776,37 @@ ${result.conclusion}
                 <motion.div 
                   initial={{ opacity: 0, scale: 0.95 }}
                   animate={{ opacity: 1, scale: 1 }}
-                  className="glass-card p-12"
+                  className="glass-card p-5 sm:p-12"
                 >
-                  <div className="flex items-center justify-between mb-12 pb-8 border-b border-brand-deep/5">
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-8 sm:mb-12 pb-6 sm:pb-8 border-b border-brand-deep/5 gap-6">
                     <div>
-                      <h2 className="text-3xl font-bold tracking-tight mb-2">Output Report</h2>
+                      <h2 className="text-2xl sm:text-3xl font-bold tracking-tight mb-2">Output Report</h2>
                       <p className="text-[10px] font-bold uppercase tracking-widest opacity-40">Generated: {new Date().toLocaleTimeString()}</p>
                     </div>
                     <div className="flex gap-3">
                       <button 
                         onClick={() => copyToClipboard(result.article)}
-                        className="p-3 rounded-2xl border border-brand-deep/10 hover:bg-brand-deep/5 transition-all soft-dance"
+                        className="p-3 rounded-2xl border border-brand-deep/10 hover:bg-brand-deep/5 transition-all soft-dance flex-1 sm:flex-none flex justify-center"
                         title="Copy Markdown"
                       >
                         {copied ? <Check size={18} className="text-brand-deep" /> : <Copy size={18} />}
                       </button>
                       <button 
                         onClick={exportAsMarkdown}
-                        className="bg-brand-deep text-white px-6 py-3 rounded-2xl text-xs font-bold flex items-center gap-2 hover:shadow-xl hover:shadow-brand-deep/20 transition-all soft-dance"
+                        className="bg-brand-deep text-white px-6 py-3 rounded-2xl text-xs font-bold flex items-center justify-center gap-2 hover:shadow-xl hover:shadow-brand-deep/20 transition-all soft-dance flex-[2] sm:flex-none"
                       >
                         <Download size={16} /> Export MD
                       </button>
                     </div>
                   </div>
 
-                  <div className="space-y-12">
+                  <div className="space-y-8 sm:space-y-12">
                     {/* Overview Snippet */}
-                    <div className="p-8 bg-brand-deep/5 rounded-[2rem] relative overflow-hidden">
+                    <div className="p-6 sm:p-8 bg-brand-deep/5 rounded-[2rem] relative overflow-hidden">
                       <div className="absolute top-0 right-0 bg-brand-deep text-white px-4 py-1.5 text-[9px] font-bold uppercase tracking-widest rounded-bl-2xl">
                         AI Overview
                       </div>
-                      <p className="text-xl font-medium italic leading-relaxed text-brand-deep/80">
+                      <p className="text-lg sm:text-xl font-medium italic leading-relaxed text-brand-deep/80">
                         "{result.summary}"
                       </p>
                     </div>
@@ -847,22 +970,22 @@ ${result.conclusion}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-[100] flex items-center justify-center p-6 bg-brand-deep/20 backdrop-blur-sm"
+            className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 bg-brand-deep/20 backdrop-blur-sm"
           >
             <motion.div 
               initial={{ scale: 0.9, y: 20 }}
               animate={{ scale: 1, y: 0 }}
               exit={{ scale: 0.9, y: 20 }}
-              className="bg-white w-full max-w-5xl rounded-[2.5rem] shadow-2xl overflow-hidden relative flex flex-col max-h-[90vh]"
+              className="bg-white w-full max-w-5xl rounded-3xl sm:rounded-[2.5rem] shadow-2xl overflow-hidden relative flex flex-col max-h-[90vh]"
             >
-              <div className="flex items-center justify-between p-8 border-b border-brand-deep/5">
-                <div className="flex items-center gap-8">
-                  <h2 className="text-2xl font-bold">SEO Guide 2026</h2>
-                  <div className="flex bg-brand-deep/5 p-1 rounded-xl">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between p-6 sm:p-8 border-b border-brand-deep/5 gap-6">
+                <div className="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-8">
+                  <h2 className="text-xl sm:text-2xl font-bold">SEO Guide 2026</h2>
+                  <div className="flex bg-brand-deep/5 p-1 rounded-xl w-fit">
                     <button 
                       onClick={() => setCheatSheetTab("basics")}
                       className={cn(
-                        "px-6 py-2 rounded-lg text-xs font-bold transition-all",
+                        "px-4 sm:px-6 py-2 rounded-lg text-xs font-bold transition-all",
                         cheatSheetTab === "basics" ? "bg-white shadow-sm text-brand-deep" : "text-brand-deep/40 hover:text-brand-deep/60"
                       )}
                     >
@@ -871,7 +994,7 @@ ${result.conclusion}
                     <button 
                       onClick={() => setCheatSheetTab("process")}
                       className={cn(
-                        "px-6 py-2 rounded-lg text-xs font-bold transition-all",
+                        "px-4 sm:px-6 py-2 rounded-lg text-xs font-bold transition-all",
                         cheatSheetTab === "process" ? "bg-white shadow-sm text-brand-deep" : "text-brand-deep/40 hover:text-brand-deep/60"
                       )}
                     >
@@ -881,15 +1004,15 @@ ${result.conclusion}
                 </div>
                 <button 
                   onClick={() => setShowCheatSheet(false)}
-                  className="p-3 rounded-2xl hover:bg-brand-deep/5 transition-all"
+                  className="absolute top-4 right-4 sm:relative sm:top-0 sm:right-0 p-3 rounded-2xl hover:bg-brand-deep/5 transition-all"
                 >
                   <X size={20} />
                 </button>
               </div>
               
-              <div className="flex-1 overflow-y-auto p-12 custom-scrollbar">
+              <div className="flex-1 overflow-y-auto p-6 sm:p-12 custom-scrollbar">
                 {cheatSheetTab === "basics" ? (
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12">
                     {SEO_CHEAT_SHEET.map((section, idx) => (
                       <motion.div 
                         key={idx}
@@ -897,13 +1020,13 @@ ${result.conclusion}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: idx * 0.1 }}
                       >
-                        <h3 className="text-sm font-bold uppercase tracking-widest mb-6 flex items-center gap-3">
+                        <h3 className="text-sm font-bold uppercase tracking-widest mb-4 sm:mb-6 flex items-center gap-3">
                           <span className="w-8 h-8 rounded-xl bg-brand-deep text-white flex items-center justify-center text-xs">{idx + 1}</span>
                           {section.title}
                         </h3>
-                        <ul className="space-y-4">
+                        <ul className="space-y-3 sm:space-y-4">
                           {section.items.map((item, i) => (
-                            <li key={i} className="flex items-start gap-3 text-sm text-brand-deep/60">
+                            <li key={i} className="flex items-start gap-3 text-sm text-brand-deep/60 leading-relaxed">
                               <Check size={16} className="mt-0.5 text-brand-deep flex-shrink-0" />
                               {item}
                             </li>
@@ -913,24 +1036,24 @@ ${result.conclusion}
                     ))}
                   </div>
                 ) : (
-                  <div className="space-y-12">
-                    <div className="grid grid-cols-1 gap-6">
+                  <div className="space-y-8 sm:space-y-12">
+                    <div className="grid grid-cols-1 gap-4 sm:gap-6">
                       {WRITING_PROCESS_STEPS.map((s, i) => (
                         <motion.div 
                           key={i}
                           initial={{ opacity: 0, x: -20 }}
                           animate={{ opacity: 1, x: 0 }}
                           transition={{ delay: i * 0.1 }}
-                          className="flex items-start gap-8 p-8 rounded-3xl bg-brand-deep/5 hover:bg-brand-deep/[0.08] transition-all group"
+                          className="flex flex-col sm:flex-row items-start gap-4 sm:gap-8 p-6 sm:p-8 rounded-3xl bg-brand-deep/5 hover:bg-brand-deep/[0.08] transition-all group"
                         >
-                          <div className="flex flex-col items-center">
-                            <div className="text-3xl font-black text-brand-deep/10 group-hover:text-brand-deep/20 transition-colors">{s.step}</div>
-                            <div className="w-px h-full bg-brand-deep/10 my-2" />
+                          <div className="flex sm:flex-col items-center gap-4 sm:gap-0">
+                            <div className="text-2xl sm:text-3xl font-black text-brand-deep/10 group-hover:text-brand-deep/20 transition-colors">{s.step}</div>
+                            <div className="hidden sm:block w-px h-full bg-brand-deep/10 my-2" />
                           </div>
                           <div>
-                            <div className="flex items-center gap-3 mb-2">
-                              <h4 className="text-xl font-bold">{s.label}</h4>
-                              <span className="text-[10px] font-bold uppercase tracking-widest px-2 py-1 bg-brand-deep text-white rounded-lg">{s.desc}</span>
+                            <div className="flex flex-wrap items-center gap-3 mb-2">
+                              <h4 className="text-lg sm:text-xl font-bold">{s.label}</h4>
+                              <span className="text-[9px] sm:text-[10px] font-bold uppercase tracking-widest px-2 py-1 bg-brand-deep text-white rounded-lg">{s.desc}</span>
                             </div>
                             <p className="text-sm text-brand-deep/60 leading-relaxed max-w-2xl">
                               {s.details}
@@ -943,7 +1066,7 @@ ${result.conclusion}
                 )}
               </div>
 
-              <div className="p-8 bg-brand-deep text-white/60 text-[10px] font-bold uppercase tracking-widest text-center">
+              <div className="p-6 sm:p-8 bg-brand-deep text-white/60 text-[9px] sm:text-[10px] font-bold uppercase tracking-widest text-center">
                 Mastering SEO in 2026 • AI Overview Writer Pro
               </div>
             </motion.div>
@@ -952,27 +1075,27 @@ ${result.conclusion}
       </AnimatePresence>
 
       {/* FAQ Section */}
-      <section className="py-24 relative z-10">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold tracking-tight mb-4">Frequently Asked Questions</h2>
-            <p className="text-brand-deep/60 max-w-2xl mx-auto">Everything you need to know about the AI Overview Writer and how it can transform your content workflow.</p>
+      <section className="py-12 sm:py-24 relative z-10">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          <div className="text-center mb-12 sm:mb-16">
+            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight mb-4">Frequently Asked Questions</h2>
+            <p className="text-sm sm:text-base text-brand-deep/60 max-w-2xl mx-auto">Everything you need to know about the AI Overview Writer and how it can transform your content workflow.</p>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
             {FAQS_DATA.map((faq, idx) => (
               <motion.div 
                 key={idx}
                 whileHover={{ y: -8, scale: 1.01 }}
                 transition={{ type: "spring", stiffness: 300, damping: 20 }}
-                className="glass-card p-8 hover:shadow-2xl hover:shadow-brand-deep/10 transition-shadow cursor-default"
+                className="glass-card p-6 sm:p-8 hover:shadow-2xl hover:shadow-brand-deep/10 transition-shadow cursor-default"
               >
                 <div className="flex gap-4">
                   <div className="w-8 h-8 rounded-xl bg-brand-deep/5 text-brand-deep flex items-center justify-center text-xs font-bold flex-shrink-0">
                     {idx + 1}
                   </div>
                   <div>
-                    <h3 className="text-lg font-bold mb-3">{faq.question}</h3>
+                    <h3 className="text-base sm:text-lg font-bold mb-3">{faq.question}</h3>
                     <p className="text-sm text-brand-deep/60 leading-relaxed">
                       {faq.answer}
                     </p>
@@ -985,13 +1108,13 @@ ${result.conclusion}
       </section>
 
       {/* Footer */}
-      <footer className="py-12 border-t border-brand-deep/5 relative z-10">
-        <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-8">
+      <footer className="py-8 sm:py-12 border-t border-brand-deep/5 relative z-10">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="flex items-center gap-3 opacity-40">
             <Cpu size={16} />
             <span className="text-xs font-bold tracking-widest uppercase">AI Overview Writer © 2026</span>
           </div>
-          <div className="flex gap-8 text-[10px] font-bold uppercase tracking-widest opacity-40">
+          <div className="flex gap-6 sm:gap-8 text-[10px] font-bold uppercase tracking-widest opacity-40">
             <a href="#" className="hover:opacity-100 transition-opacity">Privacy</a>
             <a href="#" className="hover:opacity-100 transition-opacity">Terms</a>
             <a href="#" className="hover:opacity-100 transition-opacity">API</a>

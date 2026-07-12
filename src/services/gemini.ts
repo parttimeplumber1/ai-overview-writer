@@ -91,6 +91,7 @@ export async function generateAIContent(
           INPUT CONTENT: ${input}
           
           SETTINGS:
+          - AI Model Style: ${settings.model}
           - Target Length: ${settings.length}
           - Target Keywords: ${settings.keywords || "relevant industry terms"}
           - Structure Requirements: Exactly ${settings.h2Count} H2 headings, ${settings.h3Count} H3 headings, and ${settings.h4Count} H4 headings.

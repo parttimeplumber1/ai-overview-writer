@@ -51,6 +51,7 @@ export interface GenerationSettings {
   h3Count: number;
   h4Count: number;
   keywords?: string;
+  model: string;
 }
 
 export type InputMode = 'topic' | 'keywords' | 'optimize';
